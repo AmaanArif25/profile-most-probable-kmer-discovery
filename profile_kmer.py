@@ -12,7 +12,6 @@ Reference:
 import sys
 from typing import Dict, List, Tuple
 
-
 def compute_kmer_probability(kmer: str, profile: Dict[str, List[float]]) -> float:
     """Calculates the joint probability of a k-mer given a profile matrix.
 
@@ -30,7 +29,6 @@ def compute_kmer_probability(kmer: str, profile: Dict[str, List[float]]) -> floa
     for position, nucleotide in enumerate(kmer):
         probability *= profile[nucleotide][position]
     return probability
-
 
 def profile_most_probable_kmer(
     text: str, k: int, profile: Dict[str, List[float]]
@@ -69,7 +67,6 @@ def profile_most_probable_kmer(
 
     return most_probable
 
-
 def parse_stdin() -> Tuple[str, int, Dict[str, List[float]]]:
     """Parses standard input according to the Rosalind/Stepik specification."""
     lines = [line.strip() for line in sys.stdin if line.strip()]
@@ -88,7 +85,6 @@ def parse_stdin() -> Tuple[str, int, Dict[str, List[float]]]:
         profile[nuc] = row
 
     return text, k, profile
-
 
 if __name__ == "__main__":
     dna_text, motif_length, profile_matrix = parse_stdin()
