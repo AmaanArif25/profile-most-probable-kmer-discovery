@@ -81,5 +81,5 @@ Auxiliary space to store the current candidate $k$-mer and profile matrix dimens
 ## 5. References
 
 1. **Compeau, P., & Pevzner, P. (2015).** *Bioinformatics Algorithms: An Active Learning Approach* (2nd ed., Vol. 1, Chapter 2: Which DNA Patterns Play the Role of Molecular Clocks?). Active Learning Publishers.
-2. **Stormo, G. D. (2000).** DNA binding sites: representation and discovery. *Bioinformatics*, 16(1), 16–23. https://doi.org
-3. **Schneider, T. D., Stormo, G. D., Gold, L., & Ehrenfeucht, A. (1986).** Information content of binding sites on nucleotide sequences. *Journal of Molecular Biology*, 188(3), 415–431. https://doi.org
+2. **Stormo, G. D. (2000).** DNA binding sites: representation and discovery. *Bioinformatics*, 16(1), 16–23.
+3. **Schneider, T. D., Stormo, G. D., Gold, L., & Ehrenfeucht, A. (1986).** Information content of binding sites on nucleotide sequences. *Journal of Molecular Biology*, 188(3), 415–431.
